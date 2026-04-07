@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "hyper",
+  "description": "Hyper — shared memory layer for AI agents",
+  "owner": {
+    "name": "The Soda Machine Co.",
+    "email": "team@gethyper.space"
+  },
+  "plugins": [
+    {
+      "name": "hyper",
+      "description": "Shared memory for AI agents. Gives every conversation full team context — decisions, people, tools, and activity.",
+      "source": "."
+    }
+  ]
+}
