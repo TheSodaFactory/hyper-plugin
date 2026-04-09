@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hyper": {
+      "type": "http",
+      "url": "https://hyperlink.gethyper.space/mcp"
+    }
+  }
+}
